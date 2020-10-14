@@ -51,7 +51,7 @@ This can (for example) be voluntarily (sneaking), another Plugin using the API (
 BetterChairs exposes its API via the `ChairManager` class.
 You can use `ChairManager.getInstance()` to access it (may be `null` if BetterChairs hasn't been enabled).
 
-**Take a look at the [JavaDocs](https://javadocs.sprax2013.de/BetterChairs/latest/) for a full list or API methods (+ explanations)**
+**Take a look at the [JavaDocs](https://javadocs.sprax2013.de/BetterChairs/) for a full list or API methods (+ explanations)**
 
 Here's an example:
 ```Java
