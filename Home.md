@@ -1,4 +1,4 @@
-# Welcome to the BetterChairs Wiki!
+### Welcome to the BetterChairs Wiki!
 
 Although the project is called *BetterChairs (Remastered)*, I'll call it BetterChairs for simplicity!
 
