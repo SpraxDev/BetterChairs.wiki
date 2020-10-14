@@ -1,11 +1,9 @@
 ### Welcome to the BetterChairs Wiki!
 
-Although the project is called *BetterChairs (Remastered)*, I'll call it BetterChairs for simplicity!
-
 BetterChairs aims to be compatible with all major versions and to be as lightweight as possible.
 
 If you got a problem or want a version to be fully supported,
-please [create an Issue](https://github.com/SpraxDev/BetterChairs/issues/new/choose).
+please [create an Issue](https://github.com/SpraxDev/BetterChairs/issues/new/choose) or join my [Discord Server](https://sprax.me/discord).
 
 
 # How do I install and configure BetterChairs?
