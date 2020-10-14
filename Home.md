@@ -17,4 +17,4 @@ restart the server and configure the generated files inside the newly created `p
 # How do I use the plugins API inside my own plugin?
 You'll need to add the plugin to your IDE (e.g. with maven) to access the API.
 
-You can find more information at [[Plugin API (+Events)\|Plugin API (+Events)]]
+You can find more information at [[BetterChairs API\|BetterChairs API]]
