@@ -5,7 +5,7 @@
 | [BetterChairs API](#betterchairs-api)     |
 
 # Use Maven
-You have to add my maven repository to your pom.xml
+You have to add my maven repository to your `pom.xml`:
 ```XML
 <repository>
     <id>sprax-repo</id>
@@ -51,7 +51,7 @@ This can (for example) be voluntarily (sneaking), another Plugin using the API (
 BetterChairs exposes its API via the `ChairManager` class.
 You can use `ChairManager.getInstance()` to access it (may be `null` if BetterChairs hasn't been enabled).
 
-**Take a look at the [JavaDocs](https://javadocs.sprax2013.de/BetterChairs/) for a full list or API methods (+ explanations)**
+**Take a look at the [JavaDocs](https://javadocs.sprax2013.de/BetterChairs/) for a full list or API methods (+ explanation).**
 
 Here's an example:
 ```Java
