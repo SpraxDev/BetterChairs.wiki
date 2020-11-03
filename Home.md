@@ -14,7 +14,7 @@ Download the plugin from https://github.com/SpraxDev/BetterChairs/releases and p
 restart the server and configure the generated files inside the newly created `plugins/BetterChairs/` directory.
 
 
-# How do I use the plugins API inside my own plugin?
+# How do I use BetterChair's API inside my own plugin?
 You'll need to add the plugin to your IDE (e.g. with maven) to access the API.
 
 You can find more information at [[BetterChairs API\|BetterChairs API]]
