@@ -56,9 +56,7 @@ You can use `ChairManager.getInstance()` to access it (may be `null` if BetterCh
 Here's an example:
 ```Java
 Player player = ...;
-Block block = player.getLocation().getBlock();
-
-block.setType(Material.BIRCH_STAIRS);   // Set the block to be a stair (valid block for chairs)
+Block block = player.getLocation().getBlock().getRelative(BlockFace.DOWN);
 
 ChairManager.getInstance().create(player, block);   // Create the chair and make the player sit
 ```
