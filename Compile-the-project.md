@@ -6,7 +6,7 @@ You can find the script here: **[GitHub Actions Build (Take a look at the job `b
 ## Basic requirements
 **I recommend looking into the commands run by GitHub Action as they are more detailed and should mostly be self-explaining.**
 
-You'll need [Maven](https://maven.apache.org/index.html) and the Java Development Kit (JDK 16 or newer).
+You'll need [Maven](https://maven.apache.org/index.html) and the Java Development Kit (JDK 17 or newer).
 
 Additionally, you need to run
 [Spigot BuildTools](https://hub.spigotmc.org/jenkins/job/BuildTools/)
